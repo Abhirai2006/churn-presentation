@@ -58,5 +58,5 @@ Version 2:
 ## Credits
 
 * Data: IBM Telco Customer Churn sample dataset.
-* Fonts: DM Sans and Caveat (SIL Open Font License), Yellowtail (Apache License 2.0) in version 1; Arial and Tahoma in version 2.
+* Fonts: DM Sans and Caveat (SIL Open Font License), Yellowtail (Apache License 2.0) in version 1; version 2 uses Arial for headings and text, with Yellowtail for key words and Caveat for handwritten notes. All web fonts are embedded in the HTML files.
 * Illustrations: unDraw, from the balazser/undraw-svg-collection repository, recoloured.
