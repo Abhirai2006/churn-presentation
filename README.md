@@ -14,7 +14,7 @@ Two versions of the presentation, each one self-contained HTML file that works o
 | Address | File | What it is |
 | --- | --- | --- |
 | `/` | `index.html` | Version 1: the animated deck (52 slides), with every section of the department template |
-| `/template` | `template/index.html` | Version 2: the department template's look (blue title bar, footer bands, Arial), with animations (43 slides) |
+| `/template` | `template/index.html` | Version 2: the department template's look (blue title bar, footer bands, Arial), with animations (31 slides in the talk, then 11 backup slides) |
 
 ## Deploy on Cloudflare
 
@@ -52,7 +52,8 @@ Version 1:
 
 Version 2:
 
-* Slides 27 (live cutoff demo) and 31 (bad rows) open with a question for the audience, as in version 1.
+* Slide 24 (bad rows) and backup slide 39 (live cutoff demo) open with a question for the audience, as in version 1.
+* The talk ends at Thank you (slide 31). Slides 32 to 42 are backups for questions; their footer says "Backup 1" to "Backup 11".
 
 ## Credits
 
